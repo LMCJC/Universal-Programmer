@@ -43,7 +43,7 @@ After that, follow the steps for your operating system bellow.
 To run the application you need .NET Framework 8.0 runtime
 | Description | Download |
 |-|-|
-| `x64` `runtime` | https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.20-windows-x64-installer|
+| `x64` `runtime` | https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.34-windows-x64-installer|
 
 ##### Setup
 Start **LMCJC UP-Setup.exe** in the extract path.
@@ -76,13 +76,14 @@ Linux Debian:
 ```
 ./debian_start.sh
 ```
+or drag the .sh file into the terminal and press enter.
+
 <br>
 MacOS:
 
 ```
-./macos_start.sh
+Double-click macos_start.command to launch it. Alternatively in the terminal: ./macos_start.command
 ```
-or drag the .sh file into the terminal and press enter.
 
 <br>
 <br>

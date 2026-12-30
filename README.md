@@ -45,7 +45,7 @@ Die weiteren Schritte sind unten für jedes Betriebssystem erläutert.
 Um die Anwendung auszuführen, ist die .NET Framework 8.0 Runtime erforderlich.
 | Beschreibung                          | Download                                                   |
 |---------------------------------------|----------------------------------------------------------|
-| `x64` `runtime`                      | https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.24-windows-x64-installer |
+| `x64` `runtime`                      | https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.34-windows-x64-installer |
 
 ##### Einrichtung
 Starte **LMCJC UP-Setup.exe** im extrahierten Pfad.
@@ -78,13 +78,14 @@ Linux Debian:
 ```
 ./debian_start.sh
 ```
+oder ziehe die .sh-Datei in das Terminal und bestätige dann mit der Eingabetaste.
+
 <br>
 MacOS:
 
 ```
-./macos_start.sh
+Mit Doppelklick macos_start.command starten. Alternativ im Terminal: ./macos_start.command
 ```
-oder ziehe die .sh-Datei in das Terminal und bestätige dann mit der Eingabetaste.
 
 <br>
 <br>
